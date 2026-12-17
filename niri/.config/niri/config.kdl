@@ -8,7 +8,7 @@
 // https://yalter.github.io/niri/Configuration:-Input
 input {
     keyboard {
-        repeat-rate 60
+        repeat-rate 50
         repeat-delay 200
         xkb {
             layout "hr"
@@ -92,7 +92,7 @@ layout {
     }
 
     shadow {
-        //on
+        on
         // draw-behind-window true
         softness 30
         spread 5

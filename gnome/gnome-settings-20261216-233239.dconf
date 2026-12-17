@@ -1,0 +1,82 @@
+# Schema: org.gnome.desktop.wm.keybindings
+[/]
+activate-window-menu=@as []
+begin-resize=['<Super>r']
+close=['<Shift><Super>q']
+cycle-panels=@as []
+cycle-panels-backward=@as []
+cycle-windows=['<Alt>Tab']
+cycle-windows-backward=['<Shift><Alt>Tab']
+lower=@as []
+maximize=@as []
+maximize-vertically=['<Super>s']
+minimize=@as []
+move-to-center=['<Super>c']
+move-to-workspace-1=['<Shift><Super>1']
+move-to-workspace-2=['<Shift><Super>2']
+move-to-workspace-3=['<Shift><Super>3']
+move-to-workspace-4=['<Shift><Super>4']
+move-to-workspace-last=['<Shift><Super>e']
+move-to-workspace-left=['<Shift><Super>h']
+move-to-workspace-right=['<Shift><Super>l']
+raise=@as []
+raise-or-lower=['<Super>j']
+switch-applications=['<Super>Tab']
+switch-applications-backward=['<Shift><Super>Tab']
+switch-input-source=@as []
+switch-input-source-backward=@as []
+switch-to-workspace-1=['<Super>1']
+switch-to-workspace-2=['<Super>2']
+switch-to-workspace-3=['<Super>3']
+switch-to-workspace-4=['<Super>4']
+switch-to-workspace-last=['<Super>e']
+switch-to-workspace-left=['<Super>o']
+switch-to-workspace-right=['<Super>w']
+switch-windows=@as []
+switch-windows-backward=@as []
+toggle-maximized=['<Super>f']
+toggle-on-all-workspaces=@as []
+# Schema: org.gnome.mutter.keybindings
+[/]
+toggle-tiled-left=['<Super>h']
+toggle-tiled-right=['<Super>l']
+# Schema: org.gnome.shell.keybindings
+[/]
+focus-active-notification=@as []
+screenshot=@as []
+show-screenshot-ui=@as []
+switch-to-application-1=@as []
+switch-to-application-2=@as []
+switch-to-application-3=@as []
+switch-to-application-4=@as []
+toggle-message-tray=['<Super>n']
+toggle-overview=@as []
+toggle-quick-settings=@as []
+# Schema: org.gnome.settings-daemon.plugins.media-keys
+[/]
+custom-keybindings=['/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom2/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom3/', '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom5/']
+home=['<Super>d']
+pause=@as []
+play=['<Super>space']
+screensaver=['<Super>x']
+www=['<Super>b']
+
+[custom-keybindings/custom0]
+binding='<Super>Return'
+command='/usr/bin/alacritty'
+name='Terminal'
+
+[custom-keybindings/custom2]
+binding='<Control><Alt><Super>s'
+command='/usr/bin/systemctl poweroff'
+name='Poweroff'
+
+[custom-keybindings/custom3]
+binding='<Shift><Control><Super>s'
+command='/usr/bin/systemctl suspend'
+name='Suspend'
+
+[custom-keybindings/custom5]
+binding='Print'
+command='flatpak run be.alexandervanhee.gradia --screenshot=INTERACTIVE'
+name='Gradia'

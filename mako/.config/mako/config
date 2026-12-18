@@ -3,9 +3,9 @@
 # Classic palette with semi-transparent backgrounds
 # Reload: makoctl reload
 
-font=JetBrainsMono Nerd Font Propo 10
+font=JetBrainsMono Nerd Font Propo 9
 width=400
-height=100
+height=200
 margin=4
 padding=12
 border-size=1

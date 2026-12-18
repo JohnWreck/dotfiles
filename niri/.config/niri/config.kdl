@@ -108,7 +108,7 @@ layout {
     }
 }
 
-//spawn-at-startup "waybar"
+spawn-at-startup "waybar"
 spawn-at-startup "mako" "-c" "~/.config/niri/mako/config"
 spawn-sh-at-startup "swaybg --mode fill --image $HOME/.config/niri/wall/wall001.jpg"
 
@@ -139,6 +139,9 @@ recent-windows {
     }
 }
 
+workspace "One"
+workspace "Two"
+
 window-rule {
     open-floating true
 }
@@ -153,7 +156,7 @@ window-rule {
 window-rule {
     match app-id="steam"
     match app-id="thunderbird"
-    open-on-workspace "2"
+    open-on-workspace "Two"
     open-maximized true
     open-floating false
     open-focused false
@@ -194,7 +197,7 @@ binds {
     Mod+A repeat=false { toggle-overview; }
 
     Mod+Shift+Q repeat=false { close-window; }
-    Mod+Shift+MouseLeft repeat=false { close-window; }
+    Mod+Shift+Ctrl+MouseLeft repeat=false { close-window; }
 
     Mod+H           { focus-column-left; }
     Mod+Shift+H       { swap-window-left; }
@@ -223,8 +226,8 @@ binds {
     Mod+Shift+WheelScrollDown      cooldown-ms=150 { focus-window-or-workspace-down; }
     Mod+Shift+WheelScrollUp        cooldown-ms=150 { focus-window-or-workspace-up; }
 
-    Mod+1 { focus-workspace 1; }
-    Mod+2 { focus-workspace 2; }
+    Mod+1 { focus-workspace "One"; }
+    Mod+2 { focus-workspace "Two"; }
     Mod+3 { focus-workspace 3; }
     Mod+4 { focus-workspace 4; }
     Mod+5 { focus-workspace 5; }
@@ -232,8 +235,8 @@ binds {
     Mod+7 { focus-workspace 7; }
     Mod+8 { focus-workspace 8; }
     Mod+9 { focus-workspace 9; }
-    Mod+Shift+1 { move-column-to-workspace 1; }
-    Mod+Shift+2 { move-column-to-workspace 2; }
+    Mod+Shift+1 { move-column-to-workspace "One"; }
+    Mod+Shift+2 { move-column-to-workspace "Two"; }
     Mod+Shift+3 { move-column-to-workspace 3; }
     Mod+Shift+4 { move-column-to-workspace 4; }
     Mod+Shift+5 { move-column-to-workspace 5; }

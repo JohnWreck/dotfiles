@@ -32,6 +32,6 @@ white   = "#ebdbb2"
 
 [window]
 decorations = "None"
-dimensions = { columns = 160, lines = 55 }
+#dimensions = { columns = 160, lines = 55 }
 padding = { x = 10, y = 5 }
 opacity = 1

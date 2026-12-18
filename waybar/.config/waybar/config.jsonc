@@ -23,6 +23,7 @@
   ],
 
   "custom/fedora": {
+    //"format": "",
     "format": "",
     "tooltip": true,
     "exec": "uname -r",
@@ -55,7 +56,7 @@
   "network": {
     "format-wifi": "",
     "format-ethernet": "󰈀",
-    "format-disconnected": "󰖪",
+    "format-disconnected": "<span color='#ff0000'>OFFLINE</span>",
     "tooltip-format-wifi": "{essid}\nSignal: {signalStrength}%\nIP: {ipaddr}",
     "tooltip-format-ethernet": "Ethernet\nIP: {ipaddr}",
     "tooltip-format-disconnected": "Disconnected",

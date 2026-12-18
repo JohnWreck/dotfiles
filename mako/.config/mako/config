@@ -3,30 +3,29 @@
 # Classic palette with semi-transparent backgrounds
 # Reload: makoctl reload
 
-font=Sans 11
-width=350
+font=JetBrainsMono Nerd Font Propo 10
+width=400
 height=100
 margin=4
 padding=12
-border-size=2
-border-radius=8
+border-size=1
+border-radius=4
 icons=1
 layer=overlay
 anchor=top-right
 actions=1
 
 background-color=#1d2021cc
-
 text-color=#ebdbb2
-
 border-color=#fabd2f66
-
 progress-color=source #d79921
+default-timeout=30000
 
 [urgency=low]
 border-color=#b8bb26
 background-color=#1d2021ee
 text-color=#ebdbb2
+default-timeout=15000
 
 [urgency=normal]
 border-color=#fabd2f

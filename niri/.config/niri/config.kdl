@@ -194,6 +194,7 @@ binds {
     Mod+A repeat=false { toggle-overview; }
 
     Mod+Shift+Q repeat=false { close-window; }
+    Mod+Shift+MouseLeft repeat=false { close-window; }
 
     Mod+H           { focus-column-left; }
     Mod+Shift+H       { swap-window-left; }
@@ -248,12 +249,14 @@ binds {
     Mod+Shift+Period { expel-window-from-column; }
 
     Mod+Minus { switch-preset-column-width; }
+    Mod+MouseBack { switch-preset-column-width; }
     Mod+Shift+Minus { switch-preset-column-width-back; }
 
     Mod+F { maximize-column; }
     Mod+Shift+F { fullscreen-window; }
 
     Mod+C { center-column; }
+    Mod+MouseForward { center-column; }
     Mod+Ctrl+C { center-visible-columns; }
 
     Mod+W      { toggle-window-floating; }

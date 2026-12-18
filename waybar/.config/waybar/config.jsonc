@@ -9,27 +9,27 @@
   "margin-right": 0,
 
   "modules-left": [
-    "custom/fedora"
-  ],
-
-  "modules-center": [
-    "clock"
+    "custom/os"
   ],
 
   "modules-right": [
     "load",
     "tray",
-    "network"
+    "pulseaudio",
+    "network",
+    "clock"
   ],
 
-  "custom/fedora": {
+  "custom/os": {
     //"format": "",
     "format": "",
-    "tooltip": true,
+    "tooltip": false,
     "exec": "uname -r",
     "interval":3600,
     "tooltip-format": "Kernel:{}",
-    "on-click": "pkill fuzzel || fuzzel"
+    "on-click": "pkill fuzzel || fuzzel",
+    "on-scroll-up": "niri msg action focus-column-right",
+    "on-scroll-down": "niri msg action focus-column-left"
   },
 
   "clock": {
@@ -52,6 +52,20 @@
     "icon-size": 16,
     "spacing": 8
   },
+
+  "pulseaudio": {
+    "format": "{icon}",
+    "format-muted": "<span color='#ff5555'>󰝟</span>",
+    "format-icons": {
+        "default": ["󰕿", "󰖀", "󰕾"]
+    },
+    "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
+    "on-click-right": "alacritty -e alsamixer",
+    "on-scroll-up": "pactl set-sink-volume @DEFAULT_SINK@ +5%",
+    "on-scroll-down": "pactl set-sink-volume @DEFAULT_SINK@ -5%",
+    "scroll-step": 5,
+    "smooth-scrolling-threshold": 1
+},
 
   "network": {
     "format-wifi": "",

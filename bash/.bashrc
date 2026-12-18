@@ -73,7 +73,7 @@ if [ -n "$force_color_prompt" ]; then
 fi
 
 if [ "$color_prompt" = yes ]; then
-    PS1='\[\e[38;5;245m\]\A \[\e[38;5;108m\]\w\[\e[0m\]\n\[\e[38;5;142m\]❯\[\e[0m\] '
+    PS1='\[\e[38;5;108m\]\w\[\e[0m\]\n\[\e[38;5;142m\]❯\[\e[0m\] '
 else
     PS1='> '
 fi

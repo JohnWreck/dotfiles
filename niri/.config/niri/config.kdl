@@ -231,8 +231,8 @@ binds {
     Mod+Ctrl+Up    { move-column-to-monitor-up; }
     Mod+Ctrl+Right { move-column-to-monitor-right; }
 
-    Mod+WheelScrollDown   cooldown-ms=150   { focus-column-left; }
-    Mod+WheelScrollUp     cooldown-ms=150   { focus-column-right; }
+    Mod+WheelScrollDown   cooldown-ms=150   { focus-column-right; }
+    Mod+WheelScrollUp     cooldown-ms=150   { focus-column-left; }
     Mod+Shift+WheelScrollDown      cooldown-ms=150 { focus-window-or-workspace-down; }
     Mod+Shift+WheelScrollUp        cooldown-ms=150 { focus-window-or-workspace-up; }
 

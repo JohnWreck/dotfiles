@@ -65,9 +65,9 @@ window#waybar tooltip label {
 }
 
 #pulseaudio {
+    color: #cbdbb2;
     font-size: 17px;
     padding: 0 10px;
-    color: #cbdbb2;
 }
 
 #pulseaudio.muted {
@@ -80,7 +80,7 @@ window#waybar tooltip label {
 
 #network {
     font-size: 14px;
-    color: #83a598;
+    color: #ebdbb2;
     padding: 0 10px;
 }
 
@@ -89,7 +89,7 @@ window#waybar tooltip label {
 }
 
 #load {
-    color: #b8bb26;
+    color: #a89984;
     padding: 0 12px;
 }
 

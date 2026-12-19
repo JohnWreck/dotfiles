@@ -82,7 +82,8 @@
   "load": {
     "format": "{load1}",
     "interval": 5,
-    "tooltip": true
+    "tooltip": true,
+    "on-click-right": "alacritty -e htop"
   }
 }
 

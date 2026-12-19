@@ -33,6 +33,22 @@ export FZF_DEFAULT_OPTS='--walker=file,dir --info=inline-right --highlight-line 
 export NNN_FCOLORS='6C8E6D6C00AF6DF4A7AC8EA7'
 export NNN_COLORS='#0a0a0a0a'
 export GNOME_SHELL_SLOWDOWN_FACTOR=0.6
+export NEWT_COLORS='
+root=lightgray,black
+border=gray,black
+window=lightgray,black
+shadow=black,black
+title=yellow,black
+button=black,yellow
+actbutton=black,orange
+entry=lightgray,black
+label=lightgray,black
+listbox=lightgray,black
+actlistbox=yellow,black
+sellistbox=black,yellow
+actsellistbox=black,orange
+textbox=lightgray,black
+'
 export FZF_DEFAULT_COMMAND='fd --type f --hidden . $HOME \
     --exclude .git \
     --exclude .var \

@@ -165,6 +165,13 @@ window-rule {
 
 window-rule {
     match app-id="steam"
+    open-on-workspace "Two"
+    open-maximized false
+    open-floating false
+    open-focused false
+}
+
+window-rule {
     match app-id="thunderbird"
     open-on-workspace "Two"
     open-maximized true

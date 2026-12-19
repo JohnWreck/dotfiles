@@ -44,7 +44,7 @@
             "today": "<span color='#fabd2f' background='#504945' weight='bold'><u>{}</u></span>"
         }
     },
-    "on-click-right": "zenity --calendar --width=260 --height=240 --title='Calendar'",
+    "on-click-right": "alacritty -e calcurse",
     "interval": 1
 },
 
@@ -60,7 +60,7 @@
         "default": ["󰕿", "󰖀", "󰕾"]
     },
     "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
-    "on-click-right": "alacritty -e alsamixer",
+    "on-click-right": "alacritty -e wiremix",
     "on-scroll-up": "pactl set-sink-volume @DEFAULT_SINK@ +5%",
     "on-scroll-down": "pactl set-sink-volume @DEFAULT_SINK@ -5%",
     "tooltip-format": "{desc}\nVolume: {volume}%",
@@ -75,7 +75,8 @@
     "tooltip-format-wifi": "{essid}\nSignal: {signalStrength}%\nIP: {ipaddr}",
     "tooltip-format-ethernet": "Ethernet\nIP: {ipaddr}",
     "tooltip-format-disconnected": "Disconnected",
-    "on-click-right": "notify-send 'Network usage' \"$(~/.config/waybar/scripts/network-usage.sh)\""
+    "on-click": "notify-send 'Network usage' \"$(~/.config/waybar/scripts/network-usage.sh)\"",
+    "on-click-right": "alacritty -e nmtui"
   },
 
   "load": {

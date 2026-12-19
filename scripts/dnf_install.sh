@@ -7,6 +7,7 @@ package=(
 alacritty
 bmon
 btop
+calcurse
 fd
 flameshot
 fzf
@@ -28,6 +29,7 @@ neovim
 net-tools
 nethogs
 nmap
+nmtui
 nnn
 nvtop
 p7zip
@@ -41,6 +43,7 @@ tmux
 transmission
 trash-cli
 whois
+wiremix
 wireshark
 
 )

@@ -63,6 +63,7 @@
     "on-click-right": "alacritty -e alsamixer",
     "on-scroll-up": "pactl set-sink-volume @DEFAULT_SINK@ +5%",
     "on-scroll-down": "pactl set-sink-volume @DEFAULT_SINK@ -5%",
+    "tooltip-format": "{desc}\nVolume: {volume}%",
     "scroll-step": 5,
     "smooth-scrolling-threshold": 1
 },

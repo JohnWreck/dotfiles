@@ -15,15 +15,27 @@ window#waybar {
     border-radius: 2px;
 }
 
-tooltip {
+window#waybar tooltip {
     background: #282828;
     color: #ebdbb2;
     border: 1px solid #665c54;
     border-radius: 6px;
+    box-shadow: none;
+    padding: 0;
 }
 
-tooltip label {
+window#waybar tooltip decoration {
+    box-shadow: none;
+}
+
+window#waybar tooltip box {
+    background: #282828;
+    border-radius: 6px;
+}
+
+window#waybar tooltip label {
     color: #ebdbb2;
+    background: transparent;
     padding: 5px;
 }
 

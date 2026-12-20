@@ -204,14 +204,14 @@ window-rule {
 binds {
 
     Mod+Return hotkey-overlay-title="Open a Terminal: alacritty" { spawn "alacritty"; }
-    Mod+Space hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
+    Mod+A hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
     Mod+X hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
-    Mod+Shift+Space { spawn-sh "fd -i -t f . | fuzzel --hide-before-typing -d  | while IFS= read -r f; do [ -n \"$f\" ] && xdg-open \"$f\"; done"; }
+    Mod+Shift+A { spawn-sh "fd -i -t f . | fuzzel --hide-before-typing -d  | while IFS= read -r f; do [ -n \"$f\" ] && xdg-open \"$f\"; done"; }
     Mod+D { spawn-sh "fd -it d . | fuzzel --hide-before-typing -d | xargs -r alacritty -e nnn -Aide"; }
     Mod+Ctrl+W { spawn-sh "pkill -SIGUSR2 waybar"; }
     Mod+Ctrl+Alt+S { spawn-sh "poweroff"; }
 
-    Mod+A repeat=false { toggle-overview; }
+    Mod+W repeat=false { toggle-overview; }
 
     Mod+Shift+Q repeat=false { close-window; }
     Mod+Shift+Ctrl+MouseLeft repeat=false { close-window; }
@@ -279,7 +279,7 @@ binds {
     Mod+MouseForward { center-column; }
     Mod+Ctrl+C { center-visible-columns; }
 
-    Mod+W      { toggle-window-floating; }
+    Mod+Y      { toggle-window-floating; }
     Mod+S { toggle-column-tabbed-display; }
 
     Mod+M allow-when-locked=true {spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SINK@" "toggle";}

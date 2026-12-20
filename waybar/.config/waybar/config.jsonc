@@ -28,6 +28,7 @@
     "interval":3600,
     "tooltip-format": "Kernel:{}",
     "on-click": "pkill fuzzel || fuzzel",
+    "on-click-right": "alacritty",
     "on-scroll-up": "niri msg action focus-column-left",
     "on-scroll-down": "niri msg action focus-column-right"
   },

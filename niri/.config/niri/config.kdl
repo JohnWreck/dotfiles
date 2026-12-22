@@ -205,6 +205,7 @@ binds {
 
     Mod+Return hotkey-overlay-title="Open a Terminal: alacritty" { spawn "alacritty"; }
     Mod+A hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
+    Mod+Space hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
     Mod+X hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
     Mod+Shift+A { spawn-sh "fd -i -t f . | fuzzel --hide-before-typing -d  | while IFS= read -r f; do [ -n \"$f\" ] && xdg-open \"$f\"; done"; }
     Mod+D { spawn-sh "fd -it d . | fuzzel --hide-before-typing -d | xargs -r alacritty -e nnn -Aide"; }

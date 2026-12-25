@@ -21,14 +21,13 @@
   ],
 
   "custom/os": {
-    //"format": "",
     "format": "",
     "tooltip": false,
     "exec": "uname -r",
     "interval":3600,
     "tooltip-format": "Kernel:{}",
     "on-click": "pkill fuzzel || fuzzel",
-    "on-click-right": "alacritty",
+    "on-click-right": "niri msg action center-column",
     "on-scroll-up": "niri msg action focus-column-left",
     "on-scroll-down": "niri msg action focus-column-right"
   },
@@ -45,6 +44,7 @@
             "today": "<span color='#fabd2f' background='#504945' weight='bold'><u>{}</u></span>"
         }
     },
+    "on-click": "notify-send \"$(~/.config/waybar/scripts/info.sh)\"",
     "on-click-right": "alacritty -e calcurse",
     "interval": 1
 },

@@ -143,9 +143,6 @@ recent-windows {
     binds {
         Mod+Tab       { next-window scope="all"; }
         Mod+Shift+Tab { previous-window scope="all"; }
-
-        Alt+Tab       { next-window scope="workspace"; }
-        Alt+Shift+Tab { previous-window scope="workspace"; }
     }
 }
 
@@ -228,6 +225,7 @@ binds {
     Mod+Shift+K     { move-window-up-or-to-workspace-up; }
 
     Mod+L           { focus-column-right; }
+    Alt+Tab           { focus-column-right-or-first; }
     Mod+Shift+L       { swap-window-right; }
     Mod+Shift+Right     { move-column-right; }
 
@@ -272,12 +270,12 @@ binds {
     Mod+Minus { switch-preset-column-width; }
     Mod+MouseBack { switch-preset-column-width; }
     Mod+Shift+Minus { switch-preset-column-width-back; }
+    Mod+MouseForward { switch-preset-column-width-back; }
 
     Mod+F { maximize-column; }
     Mod+Shift+F { fullscreen-window; }
 
     Mod+C { center-column; }
-    Mod+MouseForward { center-column; }
     Mod+Ctrl+C { center-visible-columns; }
 
     Mod+Y      { toggle-window-floating; }

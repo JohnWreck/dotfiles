@@ -92,11 +92,9 @@ layout {
     }
 
     border {
-        //off
-
         width 2
-        //active-color "#98971A"
-        active-color "#fabd2f"
+        active-color "#d79921"
+        //active-color "#7c6f64"
         inactive-color "#282828"
         urgent-color "#CC241D"
     }

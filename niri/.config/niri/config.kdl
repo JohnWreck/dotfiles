@@ -207,7 +207,7 @@ binds {
     Mod+Ctrl+W { spawn-sh "pkill -SIGUSR2 waybar"; }
     Mod+Ctrl+Alt+S { spawn-sh "poweroff"; }
 
-    Mod+W repeat=false { toggle-overview; }
+    Mod+Up repeat=false { toggle-overview; }
 
     Mod+Shift+Q repeat=false { close-window; }
     Mod+Shift+Ctrl+MouseLeft repeat=false { close-window; }
@@ -276,7 +276,7 @@ binds {
     Mod+C { center-column; }
     Mod+Ctrl+C { center-visible-columns; }
 
-    Mod+Y      { toggle-window-floating; }
+    Mod+W      { toggle-window-floating; }
     Mod+S { toggle-column-tabbed-display; }
 
     Mod+M allow-when-locked=true {spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SINK@" "toggle";}

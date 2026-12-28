@@ -28,12 +28,12 @@ text-color=#ebdbb2
 default-timeout=15000
 
 [urgency=normal]
-border-color=#fabd2f
+border-color=#d79921
 background-color=#1d2021ee
 text-color=#ebdbb2
 
 [urgency=critical]
-border-color=#fb4934
+border-color=#cc241d
 background-color=#1d2021f2
 text-color=#ebdbb2
 default-timeout=0
